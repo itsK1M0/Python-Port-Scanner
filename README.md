@@ -27,7 +27,7 @@ Built to understand the fundamentals of **TCP connect scanning**, **service enum
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/python-port-scanner.git
+git clone https://github.com/itsK1M0/Python-Port-Scanner.git
 cd python-port-scanner
 ```
 
